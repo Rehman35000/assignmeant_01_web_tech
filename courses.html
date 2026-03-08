@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses – SkillSpark</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-spark">
+  <div class="container">
+    <a class="navbar-brand-spark" href="index.html"><div class="brand-icon">⚡</div><span class="brand-text">Skill<span>Spark</span></span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">Courses</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="courses.html">🌐 Web Development</a></li>
+            <li><a class="dropdown-item" href="courses.html">📱 App Development</a></li>
+            <li><a class="dropdown-item" href="courses.html">🎨 UI/UX Design</a></li>
+            <li><a class="dropdown-item" href="courses.html">🤖 AI &amp; Data Science</a></li>
+            <li><hr class="dropdown-divider" style="border-color:var(--border)"></li>
+            <li><a class="dropdown-item" href="courses.html">📚 All Courses</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <a href="register.html" class="btn-spark">Get Started <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <span class="section-label">48 Courses Available</span>
+    <h1 class="fw-bold">Learn skills that <span class="gradient-text">matter</span></h1>
+    <p class="mt-3">From beginner to industry-ready in months, not years.</p>
+  </div>
+</div>
+
+<!-- COURSES -->
+<section style="padding:70px 0;">
+  <div class="container">
+    <div class="filter-bar">
+      <a href="courses.html" class="filter-btn active">All Courses</a>
+      <a href="courses.html" class="filter-btn">🌐 Web Dev</a>
+      <a href="courses.html" class="filter-btn">📱 App Dev</a>
+      <a href="courses.html" class="filter-btn">🎨 UI/UX</a>
+      <a href="courses.html" class="filter-btn">🤖 AI &amp; Data</a>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="course-card">
+          <div class="course-thumb course-thumb-web">🌐<span class="course-badge badge-popular">Popular</span><span class="price-badge">$49</span></div>
+          <div class="course-body">
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 12 weeks</span>
+              <span><i class="fas fa-signal"></i> Beginner</span>
+              <span><i class="fas fa-users"></i> 3.2K</span>
+            </div>
+            <h5>Full-Stack Web Development</h5>
+            <p>Master HTML, CSS, JavaScript, React, Node.js, and MongoDB. Build 5 production-ready projects.</p>
+            <details class="course-details">
+              <summary></summary>
+              <div class="curriculum-list">
+                <div class="curriculum-item"><div class="curriculum-num">1</div>HTML5 &amp; CSS3 Mastery</div>
+                <div class="curriculum-item"><div class="curriculum-num">2</div>JavaScript ES6+</div>
+                <div class="curriculum-item"><div class="curriculum-num">3</div>React &amp; Redux</div>
+                <div class="curriculum-item"><div class="curriculum-num">4</div>Node.js &amp; Express</div>
+                <div class="curriculum-item"><div class="curriculum-num">5</div>MongoDB &amp; Mongoose</div>
+                <div class="curriculum-item"><div class="curriculum-num">6</div>Deployment &amp; DevOps</div>
+              </div>
+            </details>
+            <div class="course-footer">
+              <div class="course-rating">★★★★★ <span>(4.9 · 847)</span></div>
+              <a href="register.html" class="btn-enroll">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="course-card">
+          <div class="course-thumb course-thumb-app">📱<span class="course-badge badge-new">New</span><span class="price-badge">$59</span></div>
+          <div class="course-body">
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 10 weeks</span>
+              <span><i class="fas fa-signal"></i> Intermediate</span>
+              <span><i class="fas fa-users"></i> 1.8K</span>
+            </div>
+            <h5>React Native App Development</h5>
+            <p>Build cross-platform iOS and Android apps using React Native, Expo, and Firebase backend.</p>
+            <details class="course-details">
+              <summary></summary>
+              <div class="curriculum-list">
+                <div class="curriculum-item"><div class="curriculum-num">1</div>React Native Fundamentals</div>
+                <div class="curriculum-item"><div class="curriculum-num">2</div>Navigation &amp; Routing</div>
+                <div class="curriculum-item"><div class="curriculum-num">3</div>State Management</div>
+                <div class="curriculum-item"><div class="curriculum-num">4</div>Firebase Integration</div>
+                <div class="curriculum-item"><div class="curriculum-num">5</div>Push Notifications</div>
+                <div class="curriculum-item"><div class="curriculum-num">6</div>App Store Deployment</div>
+              </div>
+            </details>
+            <div class="course-footer">
+              <div class="course-rating">★★★★★ <span>(4.8 · 412)</span></div>
+              <a href="register.html" class="btn-enroll">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="course-card">
+          <div class="course-thumb course-thumb-ui">🎨<span class="course-badge badge-hot">🔥 Hot</span><span class="price-badge">$39</span></div>
+          <div class="course-body">
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 8 weeks</span>
+              <span><i class="fas fa-signal"></i> Beginner</span>
+              <span><i class="fas fa-users"></i> 2.1K</span>
+            </div>
+            <h5>UI/UX Design with Figma</h5>
+            <p>Design user interfaces that delight. Learn design thinking, Figma, prototyping, and usability testing.</p>
+            <details class="course-details">
+              <summary></summary>
+              <div class="curriculum-list">
+                <div class="curriculum-item"><div class="curriculum-num">1</div>Design Thinking</div>
+                <div class="curriculum-item"><div class="curriculum-num">2</div>Wireframing &amp; Prototyping</div>
+                <div class="curriculum-item"><div class="curriculum-num">3</div>Figma Mastery</div>
+                <div class="curriculum-item"><div class="curriculum-num">4</div>Color &amp; Typography</div>
+                <div class="curriculum-item"><div class="curriculum-num">5</div>User Research</div>
+                <div class="curriculum-item"><div class="curriculum-num">6</div>Portfolio Building</div>
+              </div>
+            </details>
+            <div class="course-footer">
+              <div class="course-rating">★★★★★ <span>(4.9 · 638)</span></div>
+              <a href="register.html" class="btn-enroll">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="course-card">
+          <div class="course-thumb course-thumb-ai">🤖<span class="course-badge badge-popular">Popular</span><span class="price-badge">$69</span></div>
+          <div class="course-body">
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 16 weeks</span>
+              <span><i class="fas fa-signal"></i> Intermediate</span>
+              <span><i class="fas fa-users"></i> 4.1K</span>
+            </div>
+            <h5>AI &amp; Machine Learning</h5>
+            <p>Python, NumPy, Pandas, scikit-learn, TensorFlow &amp; PyTorch. Build ML models from scratch.</p>
+            <details class="course-details">
+              <summary></summary>
+              <div class="curriculum-list">
+                <div class="curriculum-item"><div class="curriculum-num">1</div>Python for Data Science</div>
+                <div class="curriculum-item"><div class="curriculum-num">2</div>NumPy &amp; Pandas</div>
+                <div class="curriculum-item"><div class="curriculum-num">3</div>Data Visualization</div>
+                <div class="curriculum-item"><div class="curriculum-num">4</div>Supervised Learning</div>
+                <div class="curriculum-item"><div class="curriculum-num">5</div>Neural Networks</div>
+                <div class="curriculum-item"><div class="curriculum-num">6</div>Deep Learning Projects</div>
+              </div>
+            </details>
+            <div class="course-footer">
+              <div class="course-rating">★★★★★ <span>(4.9 · 1,203)</span></div>
+              <a href="register.html" class="btn-enroll">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="course-card">
+          <div class="course-thumb course-thumb-react">⚛️<span class="course-badge badge-new">New</span><span class="price-badge">$44</span></div>
+          <div class="course-body">
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 6 weeks</span>
+              <span><i class="fas fa-signal"></i> Beginner</span>
+              <span><i class="fas fa-users"></i> 987</span>
+            </div>
+            <h5>React.js Masterclass</h5>
+            <p>Deep-dive into React hooks, context API, performance optimization, and modern patterns.</p>
+            <details class="course-details">
+              <summary></summary>
+              <div class="curriculum-list">
+                <div class="curriculum-item"><div class="curriculum-num">1</div>JSX &amp; Components</div>
+                <div class="curriculum-item"><div class="curriculum-num">2</div>Hooks Deep Dive</div>
+                <div class="curriculum-item"><div class="curriculum-num">3</div>Context &amp; State</div>
+                <div class="curriculum-item"><div class="curriculum-num">4</div>React Router</div>
+                <div class="curriculum-item"><div class="curriculum-num">5</div>Performance</div>
+                <div class="curriculum-item"><div class="curriculum-num">6</div>Testing with Jest</div>
+              </div>
+            </details>
+            <div class="course-footer">
+              <div class="course-rating">★★★★★ <span>(4.8 · 289)</span></div>
+              <a href="register.html" class="btn-enroll">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="course-card">
+          <div class="course-thumb course-thumb-python">🐍<span class="course-badge badge-hot">🔥 Hot</span><span class="price-badge">$35</span></div>
+          <div class="course-body">
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 8 weeks</span>
+              <span><i class="fas fa-signal"></i> Beginner</span>
+              <span><i class="fas fa-users"></i> 5.6K</span>
+            </div>
+            <h5>Python for Beginners</h5>
+            <p>Start your coding journey with Python. Variables, loops, functions, OOP, and real projects included.</p>
+            <details class="course-details">
+              <summary></summary>
+              <div class="curriculum-list">
+                <div class="curriculum-item"><div class="curriculum-num">1</div>Python Basics</div>
+                <div class="curriculum-item"><div class="curriculum-num">2</div>Control Flow</div>
+                <div class="curriculum-item"><div class="curriculum-num">3</div>Functions &amp; Modules</div>
+                <div class="curriculum-item"><div class="curriculum-num">4</div>OOP Concepts</div>
+                <div class="curriculum-item"><div class="curriculum-num">5</div>File Handling</div>
+                <div class="curriculum-item"><div class="curriculum-num">6</div>3 Mini Projects</div>
+              </div>
+            </details>
+            <div class="course-footer">
+              <div class="course-rating">★★★★★ <span>(4.7 · 2,147)</span></div>
+              <a href="register.html" class="btn-enroll">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="navbar-brand-spark mb-3" style="font-size:1.3rem;"><div class="brand-icon">⚡</div><span class="brand-text">Skill<span>Spark</span></span></div>
+        <p style="color:var(--text-muted);font-size:0.9rem;">Empowering university students to build the future.</p>
+        <div class="social-links mt-3">
+          <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="col-md-2 col-6"><div class="footer-heading">Courses</div><ul class="footer-links"><li><a href="#">Web Dev</a></li><li><a href="#">App Dev</a></li><li><a href="#">UI/UX</a></li><li><a href="#">AI/ML</a></li></ul></div>
+      <div class="col-md-2 col-6"><div class="footer-heading">Company</div><ul class="footer-links"><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="#">Careers</a></li></ul></div>
+      <div class="col-md-4">
+        <div class="footer-heading">Newsletter</div>
+        <div class="d-flex gap-2 mt-2">
+          <input type="email" placeholder="your@email.com" style="background:var(--dark-4);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:10px 14px;font-size:0.88rem;flex:1;">
+          <a href="#" class="btn-spark" style="padding:10px 18px;font-size:0.85rem;">Go</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 SkillSpark Inc.</p><p>Learn. Build. Launch.</p></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
